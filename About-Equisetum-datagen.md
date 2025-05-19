@@ -29,7 +29,7 @@ I dont really remember, but it should be removing LMP, SEE, and counter-move-his
 
 Results:
 
-Original data - 600M, no_pruning 530M positions
+Original data - 600M (Drofa_nnue8), no_pruning (Equisetum_dev) 530M positions
 
 ```
 Score of Drofa_nnue8 vs Equisetum_dev: 227 - 155 - 243  [0.558] 625
