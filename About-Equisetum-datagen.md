@@ -92,7 +92,7 @@ Penta | [380, 1985, 3639, 1972, 359]
 http://chess.grantnet.us/test/35390/
 ```
 
-d. Using separate binary for datagen.
+## d. Using separate binary for datagen.
 Prior to the run, Equisetum was SPSA'ed at 10000 fixed nodes:
 
 http://chess.grantnet.us/tune/36712/
